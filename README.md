@@ -37,7 +37,7 @@ Download diagram SVG
 
 • [x] Architecture design for cloud-based virtual screening
 
-• [ ] Curation of FDA-approved SMILES dataset (data/)
+• [x] Curation of FDA-approved SMILES dataset (data/)
 
 • [x] First inference baseline notebook on Google Colab (notebooks/)
 
