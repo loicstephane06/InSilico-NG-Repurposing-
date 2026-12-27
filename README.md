@@ -34,9 +34,13 @@ Download diagram SVG
 6. Project Roadmap
 
 • [x] Literature review & identification of key resistance targets (N. gonorrhoeae PBP2)
+
 • [x] Architecture design for cloud-based virtual screening
+
 • [ ] Curation of FDA-approved SMILES dataset (data/)
-• [ ] First inference baseline notebook on Google Colab (notebooks/)
+
+• [x] First inference baseline notebook on Google Colab (notebooks/)
+
 • [ ] Interactive web demo deployment on Hugging Face Spaces
 
 7. Collaboration & Contact
